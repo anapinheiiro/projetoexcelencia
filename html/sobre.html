@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExcelencIA - Sobre</title>
+
+    <link rel="stylesheet" href="/css/sobre.css">
+    <link rel="stylesheet" href="/estilosSecundarios/modal.css">
+    
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <link rel="shortcut icon" type="image/x-icon" href="/assets/tema escuro/excelencia texto ia.PNG">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLMDJ8g359HhF5sR+E/r5d8Wn8V4Wf6K38zXj+kG/H2P4+54O3M8z4G1X9G1wH1A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+
+    <header>
+        <a href="/index.html" class="logo"><img src="/assets/tema escuro/logo-excelencia.PNG" alt="Logo excelencia"></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav id="navMenu">
+            <ul class="nav-links">
+                <li><a href="/index.html">Início</a></li>
+                <li><a href="/html/sobre.html">Sobre</a></li>
+                <li><a href="/html/contato.html">Contato</a></li>
+                <li><a id="planoslink" class="botoes-maiores" href="/index.html#planos">PLANOS</a></li>
+                <li><button class="botoes-maiores" id="botaoentrar" onclick="abrirModal('login')">ENTRAR</button></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <section id="apresentacao">
+        <img class="pontilhados" src="/assets/tema escuro/pngwing.com (2).png" alt="">
+        <div class="apresentacao-inicial">
+            <img src="/assets/tema escuro/pontilhado-horizontal.png" alt="" class="pontilhado-horizontal">
+            <div class="textos">
+                <h1>SOBRE NÓS</h1>
+                <p>ExcelencIA é uma plataforma desenvolvida para ajudar pessoas a se prepararem para o mercado de
+                    trabalho com o poder da inteligência artificial. Simule entrevistas reais, feedbacks asserrtivos e
+                    conquiste autoconfiança para brilhar nas suas próximas entrevistas.</p>
+            </div>
+            <div class="imagemtexto">
+                <img src="/assets/tema escuro/time-corporativo.png" alt="">
+            </div>
+        </div>
+
+
+
+<!-- ================= MODAIS (LOGIN E REGISTRO) ================= -->
+    <div class="janela_escura" id="overlay-modal">
+
+        <!-- MODAL DE LOGIN -->
+
+        <div class="modal" id="modal-login">
+            <div class="fechar" onclick="fecharModal()">✕</div>
+            <p class="title">Bem-vindo de volta!</p>
+            <p class="textomodal">Entre e continue sua jornada rumo à ExcelêncIA.</p>
+            <form class="form" onsubmit="event.preventDefault(); alert('Login simulado!');">
+                <div class="input-group">
+                    <label for="login-email">E-mail</label>
+                    <input type="email" id="login-email" required placeholder="seu@email.com">
+                </div>
+                <div class="input-group">
+                    <label for="login-password">Senha</label>
+                    <input type="password" id="login-password" required placeholder="********">
+                    <div class="forgot">
+                        <a href="#">Esqueceu a senha?</a>
+                    </div>
+                </div>
+                <button class="sign">Entrar</button>
+            </form>
+            <div class="social-message">
+                <div class="line"></div>
+                <p class="message">Ou entre com</p>
+                <div class="line"></div>
+            </div>
+            <button class="google">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="20px" height="20px">
+                    <path fill="#FFC107"
+                        d="M43.611,20.083H42V20H24v8h11.303c-1.649,4.657-6.08,8-11.303,8c-6.627,0-12-5.373-12-12c0-6.627,5.373-12,12-12c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657C34.046,6.053,29.268,4,24,4C12.955,4,4,12.955,4,24c0,11.045,8.955,20,20,20c11.045,0,20-8.955,20-20C44,22.659,43.862,21.35,43.611,20.083z" />
+                    <path fill="#FF3D00"
+                        d="M6.306,14.691l6.571,4.819C14.655,15.108,18.961,12,24,12c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657C34.046,6.053,29.268,4,24,4C16.318,4,9.656,8.337,6.306,14.691z" />
+                    <path fill="#4CAF50"
+                        d="M24,44c5.166,0,9.86-1.977,13.409-5.192l-6.19-5.238C29.211,35.091,26.715,36,24,36c-5.202,0-9.619-3.317-11.283-7.946l-6.522,5.025C9.505,39.556,16.227,44,24,44z" />
+                    <path fill="#1976D2"
+                        d="M43.611,20.083H42V20H24v8h11.303c-0.792,2.237-2.231,4.166-4.087,5.571c0.001-0.001,0.002-0.001,0.003-0.002l6.19,5.238C36.971,39.205,44,34,44,24C44,22.659,43.862,21.35,43.611,20.083z" />
+                </svg>
+                Google
+            </button>
+            <div class="signup">
+                <p>Não tem uma conta? <a onclick="abrirModal('cadastro')">Inscreva-se</a></p>
+            </div>
+        </div>
+
+        <!-- MODAL DE CADASTRO -->
+        <div class="modal" id="modal-cadastro">
+            <div class="fechar" onclick="fecharModal()">✕</div>
+            <p class="title">Crie sua conta</p>
+            <p>Comece agora sua preparação profissional.</p>
+            <form class="form" onsubmit="event.preventDefault(); alert('Cadastro simulado!');">
+                <div class="input-group">
+                    <label for="cad-nome">Nome Completo</label>
+                    <input type="text" id="cad-nome" required placeholder="Seu nome">
+                </div>
+                <div class="input-group">
+                    <label for="cad-email">E-mail</label>
+                    <input type="email" id="cad-email" required placeholder="seu@email.com">
+                </div>
+                <div class="input-group">
+                    <label for="cad-password">Senha</label>
+                    <input type="password" id="cad-password" required placeholder="Mínimo 6 caracteres">
+                </div>
+                <div class="input-group">
+                    <label for="cad-confirm-password">Confirmar Senha</label>
+                    <input type="password" id="cad-confirm-password" required placeholder="Repita a senha">
+                </div>
+
+                <button class="sign">Cadastrar</button>
+            </form>
+
+            <div class="signup" style="margin-top: 2rem;">
+                <p>Já tem uma conta? <a onclick="abrirModal('login')">Entrar</a></p>
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+
+        <section class="frase">
+            <h1>Uma Experiência Feita para Fortalecer o Usuário</h1>
+            <p>Cada detalhe da experiência foi pensado para motivar o usuário, reforçar os seus pontos fortes e
+                transformar insegurança em autoconfiança.</p>
+        </section>
+    </section>
+
+    <svg width="100%" height="100%" id="svg" viewBox="0 0 1440 390" xmlns="http://www.w3.org/2000/svg"
+        class="transition duration-300 ease-in-out delay-150">
+        <path
+            d="M 0,400 L 0,75 C 115.96172248803828,78.04306220095694 231.92344497607655,81.08612440191386 322,86 C 412.07655502392345,90.91387559808614 476.26794258373207,97.69856459330144 576,87 C 675.7320574162679,76.30143540669856 811.0047846889952,48.11961722488038 917,41 C 1022.9952153110048,33.88038277511962 1099.7129186602872,47.82296650717704 1182,57 C 1264.2870813397128,66.17703349282296 1352.1435406698565,70.58851674641147 1440,75 L 1440,400 L 0,400 Z"
+            stroke="none" stroke-width="0" fill="#011936" fill-opacity="0.4"
+            class="transition-all duration-300 ease-in-out delay-150 path-0"></path>
+        <path
+            d="M 0,400 L 0,175 C 109.57894736842107,187.2775119617225 219.15789473684214,199.55502392344496 316,192 C 412.84210526315786,184.44497607655504 496.9473684210526,157.0574162679426 582,151 C 667.0526315789474,144.9425837320574 753.0526315789475,160.21531100478467 858,166 C 962.9473684210525,171.78468899521533 1086.8421052631577,168.0813397129187 1187,168 C 1287.1578947368423,167.9186602870813 1363.5789473684213,171.45933014354065 1440,175 L 1440,400 L 0,400 Z"
+            stroke="none" stroke-width="0" fill="#011936" fill-opacity="0.53"
+            class="transition-all duration-300 ease-in-out delay-150 path-1"></path>
+        <path
+            d="M 0,400 L 0,275 C 80.27751196172247,256.444976076555 160.55502392344494,237.88995215311004 246,241 C 331.44497607655506,244.11004784688996 422.0574162679426,268.88516746411483 523,273 C 623.9425837320574,277.11483253588517 735.2153110047848,260.56937799043067 838,251 C 940.7846889952152,241.43062200956936 1035.0813397129186,238.83732057416267 1134,244 C 1232.9186602870814,249.16267942583733 1336.4593301435407,262.08133971291863 1440,275 L 1440,400 L 0,400 Z"
+            stroke="none" stroke-width="0" fill="#011936" fill-opacity="1"
+            class="transition-all duration-300 ease-in-out delay-150 path-2"></path>
+    </svg>
+
+
+    <section id="mvv">
+        <h1>Nossos Pilares</h1>
+        <div class="mvv-container">
+            <div class="mvv">
+                <div class="mvv-icon"><img class="img-mvv" src="../assets/tema escuro/missao.png" alt=""></div>
+                <h3>Missão</h3>
+                <p>Tornar a preparação para entrevistas acessível, humana e inteligente, usando tecnologia para
+                    fortalecer a autoconfiança.</p>
+            </div>
+
+            <div class="mvv">
+                <div class="mvv-icon"><img class="img-mvv" src="../assets/tema escuro/visao.png" alt=""></div>
+                <h3>Visão</h3>
+                <p>Ser referência em desenvolvimento profissional guiado por IA de forma acolhedora e inclusiva.</p>
+            </div>
+
+            <div class="mvv">
+                <div class="mvv-icon"><img class="img-mvv" src="../assets/tema escuro/valores.png" alt=""></div>
+                <h3>Valores</h3>
+                <ul class="mvv-list">
+                    <li>Empatia e respeito</li>
+                    <li>Clareza e transparência</li>
+                    <li>Evolução contínua</li>
+                    <li>Inovação com propósito</li>
+                    <li>Excelência humana e tecnológica</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <svg width="100%" height="100%" id="svg" viewBox="0 0 1440 390" xmlns="http://www.w3.org/2000/svg"
+        class="transition duration-300 ease-in-out delay-150">
+        <path
+            d="M 0,400 L 0,75 C 68.01913875598089,72.39712918660287 136.03827751196178,69.79425837320574 247,73 C 357.9617224880382,76.20574162679426 511.86602870813397,85.2200956937799 605,91 C 698.133971291866,96.7799043062201 730.4976076555025,99.32535885167464 816,88 C 901.5023923444975,76.67464114832536 1040.1435406698565,51.47846889952153 1153,47 C 1265.8564593301435,42.52153110047847 1352.9282296650717,58.760765550239235 1440,75 L 1440,400 L 0,400 Z"
+            stroke="none" stroke-width="0" fill="#011936" fill-opacity="0.4"
+            class="transition-all duration-300 ease-in-out delay-150 path-0" transform="rotate(-180 720 200)"></path>
+        <path
+            d="M 0,400 L 0,175 C 116.09569377990434,157.88995215311004 232.19138755980867,140.7799043062201 339,138 C 445.8086124401913,135.2200956937799 543.3301435406698,146.7703349282297 624,155 C 704.6698564593302,163.2296650717703 768.4880382775118,168.13875598086125 842,169 C 915.5119617224882,169.86124401913875 998.7177033492824,166.67464114832538 1100,167 C 1201.2822966507176,167.32535885167462 1320.6411483253587,171.16267942583733 1440,175 L 1440,400 L 0,400 Z"
+            stroke="none" stroke-width="0" fill="#011936" fill-opacity="0.53"
+            class="transition-all duration-300 ease-in-out delay-150 path-1" transform="rotate(-180 720 200)"></path>
+        <path
+            d="M 0,400 L 0,275 C 118.65071770334927,277.5837320574163 237.30143540669854,280.16746411483257 323,272 C 408.69856459330146,263.83253588516743 461.444976076555,244.91387559808607 559,241 C 656.555023923445,237.08612440191393 798.9186602870814,248.177033492823 906,263 C 1013.0813397129186,277.822966507177 1084.8803827751196,296.377990430622 1168,299 C 1251.1196172248804,301.622009569378 1345.55980861244,288.311004784689 1440,275 L 1440,400 L 0,400 Z"
+            stroke="none" stroke-width="0" fill="#011936" fill-opacity="1"
+            class="transition-all duration-300 ease-in-out delay-150 path-2" transform="rotate(-180 720 200)"></path>
+    </svg>
+
+
+
+    <!-- CARROSSEL NOSSA HISTÓRIA - INÍCIO -->
+
+    <section class="nossa-historia" aria-labelledby="historia-title">
+        <div class="title-row">
+            <h2 id="historia-title">Nossa História</h2>
+            <!-- intencionalmente sem filtros / dropdowns -->
+        </div>
+
+        <div class="histo-wrap">
+            <button class="nav-small nav-left" id="hist-prev" aria-label="Anterior">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </button>
+
+            <div class="histo-carousel" id="histoCarousel" tabindex="0" role="list">
+                <!-- Exemplo de cards (substitua imagens/textos conforme necessário) -->
+                <article class="histo-card" role="listitem">
+                    <img src="/assets/tema escuro/problema.png" alt="Fundadores conversando">
+                    <div class="histo-body">
+                        <p class="histo-date">Junho - 2024</p>
+                        <p class="histo-text">O grupo percebeu a dificuldade das pessoas em entrevistas e decidiu criar
+                            uma ferramenta que unisse tecnologia e empatia.</p>
+                    </div>
+                </article>
+
+                <article class="histo-card" role="listitem">
+                    <img src="/assets/tema escuro/pesquisas.png" alt="Equipe no escritório">
+                    <div class="histo-body">
+                        <p class="histo-date">Julho - 2024</p>
+                        <p class="histo-text">Pesquisas mostraram que a maior barreira era a falta de prática e
+                            confiança, reforçando a necessidade da plataforma.</p>
+                    </div>
+                </article>
+
+                <article class="histo-card" role="listitem">
+                    <img src="/assets/tema escuro/organizar.png" alt="Página inicial antiga">
+                    <div class="histo-body">
+                        <p class="histo-date">Setembro - 2024</p>
+                        <p class="histo-text">Cada um assumiu seu papel com o objetivo de criar uma solução inovadora.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="histo-card" role="listitem">
+                    <img src="/assets/tema escuro/design.png" alt="Pessoa usando smartphone">
+                    <div class="histo-body">
+                        <p class="histo-date">Janeiro - 2025</p>
+                        <p class="histo-text">O nome ExcelêncIA nasceu, e a equipe definiu uma identidade moderna,
+                            acessível e focada no usuário.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="histo-card" role="listitem">
+                    <img src="/assets/tema escuro/inteligenciaartificial.png" alt="Equipe celebrando">
+                    <div class="histo-body">
+                        <p class="histo-date">Julho - 2025</p>
+                        <p class="histo-text">O site evoluiu com front refinado, backend sólido, IA treinada, banco de
+                            dados estruturado e início do reconhecimento facial.</p>
+                    </div>
+                </article>
+
+                <article class="histo-card" role="listitem">
+                    <img src="/assets/tema escuro/versaotestada.png" alt="Equipe celebrando">
+                    <div class="histo-body">
+                        <p class="histo-date">Agosto - 2025</p>
+                        <p class="histo-text">A primeira versão foi testada, recebendo feedback positivo pela
+                            experiência realista de entrevista.</p>
+                    </div>
+                </article>
+
+                <article class="histo-card" role="listitem">
+                    <img src="/assets/tema escuro/paginaganhoufeedback.png" alt="Equipe celebrando">
+                    <div class="histo-body">
+                        <p class="histo-date">Outubro - 2025</p>
+                        <p class="histo-text">A plataforma ganhou feedbacks mais inteligentes, interface mais fluida e
+                            melhorias em API, IA e reconhecimento facial.</p>
+                    </div>
+                </article>
+
+                <article class="histo-card" role="listitem">
+                    <img src="/assets/tema escuro/lançamento.png" alt="Equipe celebrando">
+                    <div class="histo-body">
+                        <p class="histo-date">Novembro - 2025</p>
+                        <p class="histo-text">O ExcelêncIA foi lançado ao público, tornando-se uma ferramenta acessível
+                            e transformadora para quem busca se destacar em entrevistas.</p>
+                    </div>
+                </article>
+            </div>
+
+            <button class="nav-small nav-right" id="hist-next" aria-label="Próximo">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </button>
+        </div>
+    </section>
+
+    <script>
+        /* script local para controlar navegação do carrossel */
+        (function () {
+            const carousel = document.getElementById('histoCarousel');
+            const prev = document.getElementById('hist-prev');
+            const next = document.getElementById('hist-next');
+
+            function getGap() {
+                const s = window.getComputedStyle(carousel);
+                return parseInt(s.gap || 20, 10) || 20;
+            }
+            function step() {
+                const card = carousel.querySelector('.histo-card');
+                if (!card) return carousel.clientWidth * 0.9;
+                return Math.round(card.getBoundingClientRect().width + getGap());
+            }
+
+            function toNext() {
+                const max = carousel.scrollWidth - carousel.clientWidth;
+                const s = step();
+                if (carousel.scrollLeft >= max - 5) carousel.scrollTo({ left: 0, behavior: 'smooth' });
+                else carousel.scrollBy({ left: s, behavior: 'smooth' });
+            }
+            function toPrev() {
+                const s = step();
+                if (carousel.scrollLeft <= 5) {
+                    const end = carousel.scrollWidth - carousel.clientWidth;
+                    carousel.scrollTo({ left: end, behavior: 'smooth' });
+                } else carousel.scrollBy({ left: -s, behavior: 'smooth' });
+            }
+
+            prev.addEventListener('click', toPrev);
+            next.addEventListener('click', toNext);
+
+            carousel.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowRight') { e.preventDefault(); toNext(); }
+                if (e.key === 'ArrowLeft') { e.preventDefault(); toPrev(); }
+            });
+
+            function updateNav() {
+                if (carousel.scrollWidth <= carousel.clientWidth + 2) { prev.style.display = 'none'; next.style.display = 'none'; }
+                else { prev.style.display = ''; next.style.display = ''; }
+            }
+            window.addEventListener('resize', updateNav);
+            window.addEventListener('load', updateNav);
+        })();
+    </script>
+    <!-- CARROSSEL NOSSA HISTÓRIA - FIM -->
+
+    <!-- Seção Conheça nossa Equipe -->
+    <section class="team-section">
+        <div class="team-title">Conheça nossa Equipe</div>
+        <div class="team-grid">
+            <!-- Card 1 -->
+            <div class="team-card">
+                <img src="/assets/tema escuro/fotodeperfil.png" alt="Foto de Dylan Levine" class="profile-photo">
+                <div class="member-name">Daniela Alves</div>
+                <div class="member-desc">Designer e Desenvolvedora Front-End</div>
+                <div class="member-pronoun">ela/dela</div>
+                <a href="https://linktr.ee/dylanlevine" target="_blank">
+                    <button class="linktree-btn">LINKTREE</button>
+                </a>
+            </div>
+            <!-- Card 2 -->
+            <div class="team-card">
+                <img src="/assets/tema escuro/fotodeperfil.png" alt="Foto de Sen Park" class="profile-photo">
+                <div class="member-name">Maria Fernanda</div>
+                <div class="member-desc">Design tutoring, Typography, Posters, Branding, Motion</div>
+                <div class="member-pronoun">ela/dela</div>
+                <a href="https://linktr.ee/senpark" target="_blank">
+                    <button class="linktree-btn">LINKTREE</button>
+                </a>
+            </div>
+            <!-- Card 3 -->
+            <div class="team-card">
+                <img src="/assets/tema escuro/fotodeperfil.png" alt="Foto de JungEun Jayla Park" class="profile-photo">
+                <div class="member-name">Tainá Leitão</div>
+                <div class="member-desc">Web Design, Branding, Typography, Posters, Generative Design</div>
+                <div class="member-pronoun">ela/dela<ela>
+                        <dela></dela>
+                        <ela>
+                            <dela></dela>
+                </div>
+                <a href="https://linktr.ee/jaylapark" target="_blank">
+                    <button class="linktree-btn">LINKTREE</button>
+                </a>
+            </div>
+            <!-- Última linha centralizada -->
+            <div class="team-grid-last-row">
+                <!-- Card 4 -->
+                <div class="team-card">
+                    <img src="/assets/tema escuro/fotodeperfil.png" alt="Foto de Maria Garsa" class="profile-photo">
+                    <div class="member-name">Ana Paula</div>
+                    <div class="member-desc">Illustration, Typography, Print Media, Posters</div>
+                    <div class="member-pronoun">ela/dela</div>
+                    <a href="https://linktr.ee/mariagarsa" target="_blank">
+                        <button class="linktree-btn">LINKTREE</button>
+                    </a>
+                </div>
+                <!-- Card 5 -->
+                <div class="team-card">
+                    <img src="/assets/tema escuro/fotodeperfil.png" alt="Foto de Naveen Hattis" class="profile-photo">
+                    <div class="member-name">Giovani Rocha</div>
+                    <div class="member-desc">Design Fellow</div>
+                    <div class="member-pronoun">ele/dele</div>
+                    <a href="https://linktr.ee/naveenhattis" target="_blank">
+                        <button class="linktree-btn">LINKTREE</button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ......................... RODAPÉ ......................  -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo"><img src="/   assets/tema escuro/logo-excelencia.PNG" alt=""></div>
+                <p class="tagline">Inteligência que transforma<br>entrevistas em oportunidades</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Descubra mais</h3>
+                <a href="#treinamento">Treinamento com IA em tempo real</a>
+                <a href="#feedback">Feedback inteligente personalizado</a>
+                <a href="#relatorios">Relatórios de desempenho</a>
+                <a href="#analise">Análise de expressões faciais</a>
+                <a href="#planos">Planos corporativos</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contato</h3>
+                <div class="contact-info">
+                    <div class="contact-item">📧 contato@excelencia.ai</div>
+                    <div class="contact-item">📍 São Paulo, Brasil</div>
+                    <div class="contact-item">📱 +55 11 1234-5678</div>
+                </div>
+                <div class="social-icons">
+                    <a href="#" class="social-icon" title="Website"><svg xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                            <path fill="#011936"
+                                d="M237.9 461.4C237.9 463.4 235.6 465 232.7 465C229.4 465.3 227.1 463.7 227.1 461.4C227.1 459.4 229.4 457.8 232.3 457.8C235.3 457.5 237.9 459.1 237.9 461.4zM206.8 456.9C206.1 458.9 208.1 461.2 211.1 461.8C213.7 462.8 216.7 461.8 217.3 459.8C217.9 457.8 216 455.5 213 454.6C210.4 453.9 207.5 454.9 206.8 456.9zM251 455.2C248.1 455.9 246.1 457.8 246.4 460.1C246.7 462.1 249.3 463.4 252.3 462.7C255.2 462 257.2 460.1 256.9 458.1C256.6 456.2 253.9 454.9 251 455.2zM316.8 72C178.1 72 72 177.3 72 316C72 426.9 141.8 521.8 241.5 555.2C254.3 557.5 258.8 549.6 258.8 543.1C258.8 536.9 258.5 502.7 258.5 481.7C258.5 481.7 188.5 496.7 173.8 451.9C173.8 451.9 162.4 422.8 146 415.3C146 415.3 123.1 399.6 147.6 399.9C147.6 399.9 172.5 401.9 186.2 425.7C208.1 464.3 244.8 453.2 259.1 446.6C261.4 430.6 267.9 419.5 275.1 412.9C219.2 406.7 162.8 398.6 162.8 302.4C162.8 274.9 170.4 261.1 186.4 243.5C183.8 237 175.3 210.2 189 175.6C209.9 169.1 258 202.6 258 202.6C278 197 299.5 194.1 320.8 194.1C342.1 194.1 363.6 197 383.6 202.6C383.6 202.6 431.7 169 452.6 175.6C466.3 210.3 457.8 237 455.2 243.5C471.2 261.2 481 275 481 302.4C481 398.9 422.1 406.6 366.2 412.9C375.4 420.8 383.2 435.8 383.2 459.3C383.2 493 382.9 534.7 382.9 542.9C382.9 549.4 387.5 557.3 400.2 555C500.2 521.8 568 426.9 568 316C568 177.3 455.5 72 316.8 72zM169.2 416.9C167.9 417.9 168.2 420.2 169.9 422.1C171.5 423.7 173.8 424.4 175.1 423.1C176.4 422.1 176.1 419.8 174.4 417.9C172.8 416.3 170.5 415.6 169.2 416.9zM158.4 408.8C157.7 410.1 158.7 411.7 160.7 412.7C162.3 413.7 164.3 413.4 165 412C165.7 410.7 164.7 409.1 162.7 408.1C160.7 407.5 159.1 407.8 158.4 408.8zM190.8 444.4C189.2 445.7 189.8 448.7 192.1 450.6C194.4 452.9 197.3 453.2 198.6 451.6C199.9 450.3 199.3 447.3 197.3 445.4C195.1 443.1 192.1 442.8 190.8 444.4zM179.4 429.7C177.8 430.7 177.8 433.3 179.4 435.6C181 437.9 183.7 438.9 185 437.9C186.6 436.6 186.6 434 185 431.7C183.6 429.4 181 428.4 179.4 429.7z" />
+                        </svg></a>
+                    <a href="#" class="social-icon" title="Instagram"><svg xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                            <path fill="#011936"
+                                d="M320.3 205C256.8 204.8 205.2 256.2 205 319.7C204.8 383.2 256.2 434.8 319.7 435C383.2 435.2 434.8 383.8 435 320.3C435.2 256.8 383.8 205.2 320.3 205zM319.7 245.4C360.9 245.2 394.4 278.5 394.6 319.7C394.8 360.9 361.5 394.4 320.3 394.6C279.1 394.8 245.6 361.5 245.4 320.3C245.2 279.1 278.5 245.6 319.7 245.4zM413.1 200.3C413.1 185.5 425.1 173.5 439.9 173.5C454.7 173.5 466.7 185.5 466.7 200.3C466.7 215.1 454.7 227.1 439.9 227.1C425.1 227.1 413.1 215.1 413.1 200.3zM542.8 227.5C541.1 191.6 532.9 159.8 506.6 133.6C480.4 107.4 448.6 99.2 412.7 97.4C375.7 95.3 264.8 95.3 227.8 97.4C192 99.1 160.2 107.3 133.9 133.5C107.6 159.7 99.5 191.5 97.7 227.4C95.6 264.4 95.6 375.3 97.7 412.3C99.4 448.2 107.6 480 133.9 506.2C160.2 532.4 191.9 540.6 227.8 542.4C264.8 544.5 375.7 544.5 412.7 542.4C448.6 540.7 480.4 532.5 506.6 506.2C532.8 480 541 448.2 542.8 412.3C544.9 375.3 544.9 264.5 542.8 227.5zM495 452C487.2 471.6 472.1 486.7 452.4 494.6C422.9 506.3 352.9 503.6 320.3 503.6C287.7 503.6 217.6 506.2 188.2 494.6C168.6 486.8 153.5 471.7 145.6 452C133.9 422.5 136.6 352.5 136.6 319.9C136.6 287.3 134 217.2 145.6 187.8C153.4 168.2 168.5 153.1 188.2 145.2C217.7 133.5 287.7 136.2 320.3 136.2C352.9 136.2 423 133.6 452.4 145.2C472 153 487.1 168.1 495 187.8C506.7 217.3 504 287.3 504 319.9C504 352.5 506.7 422.6 495 452z" />
+                        </svg></a>
+                    <a href="#" class="social-icon" title="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                            <path fill="#011936"
+                                d="M196.3 512L103.4 512L103.4 212.9L196.3 212.9L196.3 512zM149.8 172.1C120.1 172.1 96 147.5 96 117.8C96 103.5 101.7 89.9 111.8 79.8C121.9 69.7 135.6 64 149.8 64C164 64 177.7 69.7 187.8 79.8C197.9 89.9 203.6 103.6 203.6 117.8C203.6 147.5 179.5 172.1 149.8 172.1zM543.9 512L451.2 512L451.2 366.4C451.2 331.7 450.5 287.2 402.9 287.2C354.6 287.2 347.2 324.9 347.2 363.9L347.2 512L254.4 512L254.4 212.9L343.5 212.9L343.5 253.7L344.8 253.7C357.2 230.2 387.5 205.4 432.7 205.4C526.7 205.4 544 267.3 544 347.7L544 512L543.9 512z" />
+                        </svg></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 excelencIA. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    <!-- ......................... RODAPÉ ......................  -->
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="/js/script.js"></script>
+    <script src="/estilosSecundarios/modal.js"></script>
+    <script>
+        // Menu hambúrguer
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+
+        menuToggle.addEventListener('click', function() {
+            this.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Fechar menu ao clicar em um link
+        document.querySelectorAll('.nav-links a, .nav-links button').forEach(item => {
+            item.addEventListener('click', () => {
+                menuToggle.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // Fechar menu ao clicar fora
+        document.addEventListener('click', (e) => {
+            if (!menuToggle.contains(e.target) && !navMenu.contains(e.target)) {
+                menuToggle.classList.remove('active');
+                navMenu.classList.remove('active');
+            }
+        });
+    
+    </script>
+    
+</body>
+
+</html>
